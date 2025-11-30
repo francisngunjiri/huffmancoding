@@ -1,0 +1,34 @@
+# CMake build directory
+build/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Object files and libraries
+*.o
+*.a
+*.so
+*.dylib
+
+# Executables
+HuffmanShowcase
+*.exe
+
+# Temporary files
+*.tmp
+*.log
+
+# CMake temporary files
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+
+# Compiled Python
+__pycache__/
+*.pyc
